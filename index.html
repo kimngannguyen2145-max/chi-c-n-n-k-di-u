@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chiếc Nón Kỳ Diệu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>CHIẾC NÓN KỲ DIỆU</h1>
+            <div class="score-board">
+                <span>Điểm: <span id="score">0</span></span>
+            </div>
+        </header>
+
+        <main>
+            <div class="wheel-section">
+                <!-- SVG Wheel will be injected or drawn here -->
+                <div class="wheel-container">
+                    <canvas id="wheelCanvas" width="500" height="500"></canvas>
+                    <div class="pointer">▼</div>
+                </div>
+                <button id="spinBtn" class="spin-button">QUAY!</button>
+            </div>
+
+            <div class="puzzle-section">
+                <div class="category-hint">CHỦ ĐỀ: TỰ DO</div>
+                <div id="puzzle-board" class="puzzle-board"></div>
+                <!-- Keyboard or Input will go here -->
+                <div class="controls">
+                    <input type="text" id="guessInput" maxlength="1" placeholder="Nhập 1 chữ cái" autocomplete="off">
+                    <button id="guessBtn">Đoán</button>
+                    <button id="solveBtn">Giải ô chữ</button>
+                </div>
+                <div id="message" class="message"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
