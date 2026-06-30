@@ -1,0 +1,24 @@
+{
+  "name": "chi-c-n-n-k-di-u",
+  "version": "1.0.0",
+  "description": "Chiếc Nón Kỳ Diệu - A Vietnamese word puzzle game",
+  "main": "script.js",
+  "scripts": {
+    "start": "python3 -m http.server 8000 || python -m http.server 8000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kimngannguyen2145-max/chi-c-n-n-k-di-u.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kimngannguyen2145-max/chi-c-n-n-k-di-u/issues"
+  },
+  "homepage": "https://github.com/kimngannguyen2145-max/chi-c-n-n-k-di-u#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
